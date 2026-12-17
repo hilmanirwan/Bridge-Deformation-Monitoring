@@ -1,0 +1,4 @@
+target,round,easting_m,northing_m,height_m,delta_e_mm,delta_n_mm,delta_h_mm,horizontal_mm
+T01,0,100,200,10,0,0,0,0
+T01,1,100.003,200.004,10.003,3,4,3,5
+T01,2,100.006,200.008,10.002,6,8,2,10

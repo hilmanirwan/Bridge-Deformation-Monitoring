@@ -1,0 +1,24 @@
+REPEAT OBSERVATIONS AND COMPARE TARGET POSITIONS
+
+Teaching example | All values in example.csv are synthetic.
+This workflow illustrates the calculation and review process. It does not
+reproduce a client procedure or include any original field records.
+
+Inputs
+A baseline and at least one repeat round, stable reference observations, target IDs, survey times and coordinate units. The practice file contains only the target positions.
+
+Procedure
+1. Match each target to its baseline by ID. Confirm that every round uses the same reference frame, height datum and units. Keep the original readings unchanged.
+
+2. Check reference observations for each round before comparing targets. Flag a round for review if the reference changed or the target identity is uncertain. The sample assumes these checks passed.
+
+3. Subtract the baseline easting, northing and height from each repeat position. Multiply each difference in metres by 1,000. Positive values mean east, north and up.
+
+4. Calculate horizontal displacement in millimetres as sqrt(delta_e_mm^2 + delta_n_mm^2). Keep vertical change separate. For T01 in round 1, sqrt(3^2 + 4^2) = 5 mm.
+
+5. Compare round 2 with round 0 again. The horizontal displacement is 10 mm and the vertical change is +2 mm. Comparing only adjacent rounds would answer a different question.
+
+6. Report the reference checks, measurement uncertainty and any missing observations with the displacement table. A coordinate difference alone cannot establish structural safety.
+
+Expected output
+A displacement table by target and round, plus a log of any observations requiring review.
