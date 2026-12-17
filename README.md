@@ -7,6 +7,27 @@
 
 I monitored bridge elements during box tunnel jacking. I used a robotic total station to observe the same targets over successive survey rounds, then compiled the readings for technical review.
 
+## 📷 Field photos
+
+| Tripod setup | Observation from the bridge deck | Positioning the survey staff |
+|:---:|:---:|:---:|
+| [![Tripod setup](assets/instrument-setup.jpg)](assets/instrument-setup.jpg) | [![Observation from the bridge deck](assets/staff-observation.jpg)](assets/staff-observation.jpg) | [![Positioning the survey staff](assets/staff-positioning.jpg)](assets/staff-positioning.jpg) |
+
+| Overhead work inside the tunnel | Interior of the box tunnel |
+|:---:|:---:|
+| [![Overhead work inside the tunnel](assets/overhead-work.jpg)](assets/overhead-work.jpg) | [![Interior of the box tunnel](assets/tunnel-interior.jpg)](assets/tunnel-interior.jpg) |
+
+<details>
+<summary>Briefing and field team photos</summary>
+
+| Crew briefing | Field team at the excavation |
+|:---:|:---:|
+| [![Crew briefing](assets/team-briefing.jpg)](assets/team-briefing.jpg) | [![Field team at the excavation](assets/field-team.jpg)](assets/field-team.jpg) |
+
+</details>
+
+*Original field photographs, cropped or redacted for privacy. Location metadata removed.*
+
 ## How much did a target move relative to the baseline?
 
 > **Simulated example** · All values below are invented for practice. The project description above reflects my field experience.
